@@ -1,3 +1,5 @@
+![AI 每日速递](assets/banner.png)
+
 # 🤖 AI 每日速递 | AI Daily Digest
 
 <p align="center">
