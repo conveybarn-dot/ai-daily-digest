@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "filter_keywords": false,
+      "name": "OpenAI 新闻",
+      "name_en": "OpenAI News",
+      "url": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "filter_keywords": false,
+      "name": "谷歌 AI 博客",
+      "name_en": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/"
+    },
+    {
+      "filter_keywords": false,
+      "name": "Hugging Face 博客",
+      "name_en": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "filter_keywords": true,
+      "name": "Hacker News",
+      "name_en": "Hacker News",
+      "url": "https://news.ycombinator.com/rss"
+    }
+  ]
+}
